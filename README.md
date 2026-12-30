@@ -104,7 +104,7 @@ We're committed to providing you with the best support possible, and we apprecia
 
 ## Citation
 
-This project is currently contributed by [Faheem](https://github.com/TheFaheem). If you find 🛠️LMBuilder helpful for your research or work, please cite:
+This project is currently contributed by [Faheem](https://github.com/xdevfaheem). If you find 🛠️LMBuilder helpful for your research or work, please cite:
 ```bibtex
 @online{llmbuilder,
     author = {Mohammed Faheem},
